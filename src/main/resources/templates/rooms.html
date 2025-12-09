@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Chat Rooms</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <h2>Choose Room</h2>
+
+    <form action="/chat" method="get" class="col-md-4">
+
+        <label>Room ID</label>
+        <input name="roomId" class="form-control mb-2" placeholder="room1" required>
+
+        <label>Your Username</label>
+        <input name="sender" class="form-control mb-2" placeholder="alice" required>
+
+        <button class="btn btn-primary w-100">Join Chat</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
